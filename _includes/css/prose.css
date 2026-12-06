@@ -30,3 +30,8 @@
 .prose .media-placeholder strong { display: block; font-family: var(--font-display); font-style: normal; font-weight: normal; color: var(--ink); margin-bottom: .4em; }
 .prose .media-placeholder img { width: 100%; margin-bottom: .5em; }
 .post-meta { font-style: italic; color: var(--ink-soft); text-align: center; margin-top: -.4em; }
+.post-archive { list-style: none; padding: 0; }
+.post-archive li + li { border-top: 1px dashed rgb(43 29 18 / .25); }
+.post-archive a { display: block; padding: .5em 0; text-decoration: none; }
+.post-archive a:hover { text-decoration: underline; }
+.post-archive time { display: block; font-size: .8rem; font-style: italic; color: var(--ink-soft); }
