@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "LinkWrapped: Gift-Wrap a Link"
+title: "LinkWrapped: Gift-Wrap a URL"
 date: 2026-12-22 00:30:00 -0600
 categories:
 description: "Turn any link into a present they get to unwrap. LinkWrapped puts your URL and a personal card inside a shiny 3D gift box. Free, no sign-up."
