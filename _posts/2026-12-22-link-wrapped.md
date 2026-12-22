@@ -5,18 +5,18 @@ date: 2026-12-22 00:30:00 -0600
 categories:
 description: "Turn any link into a present they get to unwrap. LinkWrapped puts your URL and a personal card inside a shiny 3D gift box. Free, no sign-up."
 image:
-  path: /assets/images/link-wrapped-og.jpg
+  path: /assets/images/link-wrapped-evergreen-og.jpg
   width: 1200
   height: 630
-  alt: "A gift box in red and white striped paper with a gold bow and a tag reading: For you, tap to unwrap"
+  alt: "A gift box in green plaid paper with a red bow and a tag reading: For you, tap to unwrap"
 ---
 
 **New!** From the project lab of Bronius Motekaitis, just in time for Christmas: <em>LinkWrapped</em>!
 
 <div class="media-placeholder">
-  <a href="https://link-wrapped.com/DpmvAJp"><img src="{{ "/assets/images/link-wrapped-og.jpg" | relative_url }}"
+  <a href="https://link-wrapped.com/DpmvAJp"><img src="{{ "/assets/images/link-wrapped-evergreen-og.jpg" | relative_url }}"
        width="1200" height="630"
-       alt="A gift box in red and white striped paper with a gold bow and a tag reading: For you, tap to unwrap">Go ahead, unwrap this one</a>
+       alt="A gift box in green plaid paper with a red bow and a tag reading: For you, tap to unwrap">Go ahead, unwrap this one</a>
 </div>
 
 Ever send somebody a really good link, and it lands in the chat looking like a parking ticket? <a href="https://link-wrapped.com">LinkWrapped</a> gift-wraps it. Paste in a URL, write a card, pick the paper, and send. What they get is a big, shiny 3D present with your card waiting inside.
