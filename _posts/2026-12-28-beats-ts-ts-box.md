@@ -19,7 +19,9 @@ image:
        alt="Beats-ts-ts Box in neon lights beside a chrome robot DJ with its hand on a record">Drop the needle on this one</a>
 </div>
 
-Say it out loud: *beats-ts-ts, beats-ts-ts*. There, you've already warmed up. <a href="https://beats.labs.bronius.com/">Beats-ts-ts Box</a> is my latest vibe coding project, a drum machine and live looper that runs on the noises you make with your mouth.
+In fourth grade, I got called out for whistling at my desk. Now, thanks to Claude Code, I finally have a dream drum machine of my own, and making noise is the whole point.
+
+Say it out loud: *beats-ts-ts, beats-ts-ts*. There, you've already warmed up. <a href="https://beats.labs.bronius.com/">Beats-ts-ts Box</a> is my latest vibe coding project, a beat maker and live looper that runs on the noises you make with your mouth.
 
 It's free, it runs in your browser, and there's no sign-up.
 
